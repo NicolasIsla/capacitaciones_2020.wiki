@@ -1,0 +1,2 @@
+No tuve mayores problemas al implementar y usar git, solo seguí los pasos del video. Con respecto a los nuevos controles tampoco tuve problemas, ya que se encontraba bien explicado el mecanismo en el código. Solo revise el discord para comprobar los códigos para hacer correr el programa y lo logre con exito!!!!
+Después lo subí a mi repositorio con los respectivos comentarios, y lo volví a modificar para mayor movilidad después lo subí de nuevo.
